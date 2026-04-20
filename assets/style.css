@@ -1,0 +1,87 @@
+:root {
+    --primary: #2563EB;
+    --secondary: #EF4444;
+    --bg: #F8FAFC;
+    --card: #FFFFFF;
+    --text: #1E293B;
+    --subtext: #64748B;
+    --green: #22C55E;
+    --yellow: #FACC15;
+    --red: #EF4444;
+}
+
+html, body, [class*="css"] {
+    font-family: "Inter", sans-serif;
+    background: linear-gradient(180deg, #eef5ff 0%, #f8fbff 100%);
+    color: var(--text);
+}
+
+.main-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 0.3rem;
+}
+
+.sub-title {
+    color: var(--subtext);
+    margin-bottom: 1.2rem;
+}
+
+.hero-card, .metric-card, .section-card {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.08);
+    border: 1px solid rgba(37, 99, 235, 0.08);
+}
+
+.metric-value {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.metric-label {
+    color: var(--subtext);
+    font-size: 0.95rem;
+}
+
+.risk-box {
+    border-radius: 18px;
+    padding: 18px;
+    color: white;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 14px;
+    font-size: 1.2rem;
+}
+
+.low-risk {
+    background: linear-gradient(90deg, #16a34a, #22c55e);
+}
+
+.medium-risk {
+    background: linear-gradient(90deg, #d97706, #facc15);
+}
+
+.high-risk {
+    background: linear-gradient(90deg, #dc2626, #ef4444);
+}
+
+div.stButton > button {
+    background: linear-gradient(90deg, #2563EB, #3B82F6);
+    color: white;
+    border: none;
+    padding: 0.7rem 1.3rem;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+div.stDownloadButton > button {
+    background: linear-gradient(90deg, #2563EB, #3B82F6);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+}
